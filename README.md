@@ -10,51 +10,31 @@ Der SAP Stammtisch Magdeburg ist ein regelmäßiges Treffen der lokalen SAP Comm
 
 Unsere Treffen sind immer am letzten Montag im ungeraden Monat. Normalerweise treffen wir uns im [SAP University Competence Center (SAP UCC) am Universitätsplatz 12, Magdeburg](https://maps.app.goo.gl/BaQuaCSnDzYChWbK6). Manchmal sind wir auch zu Gast bei regionalen Unternehmen und Organisationen. Seit 2022 sind wir dazu übergegangen, hybride Meetings durchzuführen. 
 
-## Aktuelles - Nächstes Treffen - #45
+## Aktuelles - Nächstes Treffen - #46
 
 
-![Teaser](archiv/20261130/sst_apps_von_morgen.jpg)
+![Teaser](archiv/20270125/sst_teaser_gamification.jpg)
 
-### Schwerpunktthema: "Was sind die Apps von morgen?"
+### Schwerpunktthema: "Gamification im Business"
 
-- Termin: 30.11.2026 - **Hybrid**
+- Termin: 25.01.2027 - **Hybrid**
 - 18:30 Uhr Einlass im SAP UCC
 - 19:00 Start der Vorträge und des virtuellen Meetings
 - 21:30 voraussichtliches Ende des offiziellen Teils
 
 #### Agenda
 
-Wir wollen das Jahr 2026 ausklingen lassen und wie gewohnt in die Zukunft schauen: Was sind die Apps von morgen? 
+Wir wollen das Jahr 2027 mit einem besonderen Thema beginnen: "Gamification im Business".
 
-Wenn wir Apps sagen, meinen wir vor allem gelungene SAP FIORI Anwendungen oder auch SAP Freestyle Apps für ganz spezielle Themen. Apps, die die Anwender überzeugt haben, Probleme lösen und sich vom Rest abheben. Wir wollen einen kleinen Pitch veranstalten "Show me your Apps" und suchen Eure coolen Lösungen, vorgestellt in max. 10 min.
+Wir haben bereits Beiträge? Falls Ihr noch einen Beitrag habt, der unbedingt Platz in unserer Agenda bekommen sollte, meldet Euch bei uns. 
 
-Die Apps der Zukunft könnten KI Chats mit generierten Oberflächen sein - auch bekannt als Headless Apps oder appless. Vielleicht brauchen wir für die Anwender gar keine Apps mehr, weil SAP die Vision des "Autonomous Enterprise" umsetzen konnte? Oder wir haben sprachgesteuerte Apps? Implantate im Kopf? Oder Virtual und Augmented Reality setzt sich doch noch durch? 
-
-Wir wissen es nicht und genau darüber wollen wir mit Euch diskutieren. Ihr könnt gern eigene Ideen einbringen und müsst dafür nicht vor Ort sein - der SAP Stammtisch Magdeburg ist wie gewohnt hybrid.
-
-Unsere vorläufige Teilnehmerliste*:
-
-| Titel                                                                          | Name                  |
-| ------------------------------------------------------------------------------ | --------------------- |
-| SAP FIORI Responsible Management                                               | Carsten (IN4MD)       |
-| Zeiterfassung                                                                  | Jens (FAM)            |
-| PDF Designer für den SAP Druck                                                 | Agon                  |
-| Power Exit Parameters - Strukturierte Steuerung von Prozessparametern          | Enno (Inwerken)       |
-| ABAP Processing Center - SAP Hintergrundprozesse einheitlich unter Kontrolle   | Marcel (Brandeis)     |
-| Transparenz im Lager in Sekundenschnelle: Gefahrstoff-Monitoring mit SAP Fiori | Daniel (Flowprime)    |
-| plico - Vertrauensvolle KI                                                     | Frank/Sarah (operayo) |
-| Nexo - DSAG Community Bot                                                      | Klaus (DSAG/TTS)      |
-| Weder Dashboard noch Chatbot: Reporting, bei dem Chat und UI dieselbe App sind | Mike                  |
-| BDT - Bessere Anforderungen                                                    | Jörg                  |
-
-*: Die Reihenfolge legen wir spontan fest. Die Teilnehmerliste und die Titel können sich noch ändern. 
-
+Details zur Agenda folgen.
 
 ### Anmeldung und Link zum virtuellen Meeting
 
-- [Anmeldung - Vor Ort Gäste](https://www.in4md-service.de/45-sap-stammtisch-magdeburg/)
-- [Anmeldung - virtuelle Gäste](https://www.linkedin.com/events/45-sapstammtischmagdeburg11-2027516768090915889152/)
-- [Link zum virtuellen Meeting](https://teams.microsoft.com/meet/344031049369935?p=n1mqOwPGlVU0ThbRWK)
+- [Anmeldung - Vor Ort Gäste - kommt noch]()
+- [Anmeldung - virtuelle Gäste - kommt noch]()
+- [Link zum virtuellen Meeting - kommt noch]()
 
 
 ### Sonstige Informationen
@@ -86,6 +66,20 @@ Wir freuen uns auf Euren Besuch!
 ## Archiv - bisherige Treffen und Dokumente
 
 ### 2026
+
+- 30.11.2026 - #45 - Vor-Ort SAP UCC Hybrid: Schwerpunktthema: „Was sind die Apps von morgen?“
+    - App Vorstellungen:
+        - SAP FIORI Responsible Management - Carsten (IN4MD)
+        - Zeiterfassung - Jens (FAM)
+        - PDF Designer für den SAP Druck - Agon
+        - Power Exit Parameters - Strukturierte Steuerung von Prozessparametern - Enno (Inwerken)
+        - ABAP Processing Center - SAP Hintergrundprozesse einheitlich unter Kontrolle - Marcel (Brandeis)
+        - Transparenz im Lager in Sekundenschnelle: Gefahrstoff-Monitoring mit SAP Fiori - Daniel (Flowprime)
+        - plico - Vertrauensvolle KI - Frank/Sarah (operayo)
+        - Nexo - DSAG Community Bot - Klaus (DSAG/TTS)
+        - Weder Dashboard noch Chatbot: Reporting, bei dem Chat und UI dieselbe App sind - Mike
+    - Sonstige
+        - [Teaser](archiv/20261130/sst_apps_von_morgen.jpg)                  |
 
 - 28.09.2026 - #44 - Vor-Ort SAP UCC Hybrid: Schwerpunktthema: „Was macht Analytics von morgen?“
     - Vorträge
@@ -277,4 +271,4 @@ Wir freuen uns auf Euren Besuch!
 [BA Business Advice GmbH](https://www.ba-gmbh.com)
 
 
-last modified: 27.11.2026 mdjoerg
+last modified: 17.12.2026 mdjoerg
